@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Lottie"
+  short_description: "Create, import, edit, and verify Lottie animation."
+  default_prompt: "Create a Lottie animation for this scene and verify its render."

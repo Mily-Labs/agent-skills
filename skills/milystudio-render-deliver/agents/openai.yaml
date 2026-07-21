@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Render and Delivery"
+  short_description: "Render, package, checksum, and deliver media."
+  default_prompt: "Render this project for the requested platforms and generate a delivery report."

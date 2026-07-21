@@ -11,6 +11,13 @@
       "description": "Author virtuoso, art-directed Lottie animations from a prompt — logo reveals, kinetic type, liquid morphs, seamless loops — verified in a local Skottie player.",
       "category": "Developer Tools",
       "keywords": ["lottie", "animation", "motion-design", "skottie"]
+    },
+    {
+      "name": "milystudio-studio",
+      "source": "./plugins/milystudio-studio",
+      "description": "Complete MilyStudio creator workflow skills for editing, audio, color, captions, motion, rendering, and QC.",
+      "category": "Developer Tools",
+      "keywords": ["video-editing", "audio-post", "captions", "motion-design", "ffmpeg"]
     }
   ]
 }

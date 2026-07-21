@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Multicam Editor"
+  short_description: "Synchronize and edit multicamera footage."
+  default_prompt: "Synchronize these camera angles and create a multicam edit."

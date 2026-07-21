@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Color Grade"
+  short_description: "Correct and grade footage with scopes."
+  default_prompt: "Match these shots and create a restrained final grade."

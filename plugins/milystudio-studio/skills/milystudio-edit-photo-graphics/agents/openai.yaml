@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Photo and Graphics"
+  short_description: "Prepare still images and graphics for an edit."
+  default_prompt: "Prepare these images and graphics for use in the timeline."

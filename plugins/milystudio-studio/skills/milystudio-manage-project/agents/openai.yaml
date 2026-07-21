@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Project Manager"
+  short_description: "Manage MilyStudio projects safely."
+  default_prompt: "Create a new MilyStudio project and configure its media, timebase, and autosave."

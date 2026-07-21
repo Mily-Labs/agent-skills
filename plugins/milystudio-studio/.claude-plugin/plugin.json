@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "milystudio-studio",
+  "displayName": "MilyStudio Creator Stack",
+  "description": "Twenty-nine workflow skills for video editing, audio post, color, captions, motion graphics, rendering, and QC.",
+  "author": {
+    "name": "Mily Labs",
+    "url": "https://github.com/Mily-Labs"
+  },
+  "homepage": "https://github.com/Mily-Labs/agent-skills/tree/main/plugins/milystudio-studio",
+  "repository": "https://github.com/Mily-Labs/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "video-editing",
+    "audio-post",
+    "captions",
+    "motion-design",
+    "ffmpeg"
+  ]
+}
+

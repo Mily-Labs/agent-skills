@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Dubbing"
+  short_description: "Produce synchronized multilingual dubbing."
+  default_prompt: "Dub this sequence into the target language and preserve speaker identity."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Masks and Keys"
+  short_description: "Create masks, chroma keys, and background separation."
+  default_prompt: "Key this subject and refine the mask around difficult edges."

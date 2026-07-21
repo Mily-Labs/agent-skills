@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Titles"
+  short_description: "Create readable titles, lower thirds, and credits."
+  default_prompt: "Create a title system and lower thirds for this video."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Subtitles"
+  short_description: "Author, style, time, and validate subtitles."
+  default_prompt: "Create accurate subtitles with readable line breaks and timing."

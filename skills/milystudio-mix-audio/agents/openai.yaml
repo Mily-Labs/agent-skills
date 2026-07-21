@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Audio Mix"
+  short_description: "Balance dialogue, music, ambience, and effects."
+  default_prompt: "Mix this project for clear dialogue and consistent loudness."

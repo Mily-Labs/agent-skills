@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/Mily-Labs/codex-agents",
+  "commit": "4ac79295b436728b6d731e65f437fcae12dcda71",
+  "collections": ["studio", "full"],
+  "license": "MIT"
+}

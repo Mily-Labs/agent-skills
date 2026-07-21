@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "name": "studio",
+  "version": "0.1.0",
+  "agents": [
+    {
+      "name": "studio-assistant-editor",
+      "path": "agents/studio-assistant-editor.toml",
+      "sha256": "bf800370ffb2434fa644cd45efd65197b386071f232bf3901b21fa0c8acaf228"
+    },
+    {
+      "name": "studio-audio-post-engineer",
+      "path": "agents/studio-audio-post-engineer.toml",
+      "sha256": "2de0be7a0c381e16ea1cb44531128986542e654ead1a4b4cf73328f1a7ba5f06"
+    },
+    {
+      "name": "studio-captions-localization-editor",
+      "path": "agents/studio-captions-localization-editor.toml",
+      "sha256": "5508ade5ebdf4d5970daabacd60958d677b81fdbdb9c01a6526c8e6e3575996b"
+    },
+    {
+      "name": "studio-colorist",
+      "path": "agents/studio-colorist.toml",
+      "sha256": "c9c5e02b5f190cd9aa39bb66d256a731cf408f9afada0158d2a5ed1b74761bb9"
+    },
+    {
+      "name": "studio-export-qc",
+      "path": "agents/studio-export-qc.toml",
+      "sha256": "5fba8aa662933d98295ed71b5c9c4a30a15c9690b137b05a7d9e2367b5bdf48c"
+    },
+    {
+      "name": "studio-media-ffmpeg-operator",
+      "path": "agents/studio-media-ffmpeg-operator.toml",
+      "sha256": "79cbc36455193717ed59507d22f471bb4e8eba6e2d708d7c577313b81e6ab3fb"
+    },
+    {
+      "name": "studio-motion-lottie-designer",
+      "path": "agents/studio-motion-lottie-designer.toml",
+      "sha256": "afe6c6dcf187c750cd376ee6ef4117c8c49bad8dc7ac4c8199746e8d6af03201"
+    },
+    {
+      "name": "studio-orchestrator",
+      "path": "agents/studio-orchestrator.toml",
+      "sha256": "c0b84982b1a802e8675d1a55242e8eb88cc497be5f900ed7e59e3610f4f40c47"
+    },
+    {
+      "name": "studio-video-editor",
+      "path": "agents/studio-video-editor.toml",
+      "sha256": "71d5a2cc3f2956b9957c2d703ae2f940a3e4f507a7ac9373eded7493adaefe5d"
+    },
+    {
+      "name": "studio-voice-dubbing-director",
+      "path": "agents/studio-voice-dubbing-director.toml",
+      "sha256": "adcc5af3008b4f9abd3fc2bdbdb5a9a2358daf518e764d4893909c4305194c5c"
+    },
+    {
+      "name": "swarm-trace-improvement-analyst",
+      "path": "agents/swarm-trace-improvement-analyst.toml",
+      "sha256": "7a727d21157a0d68e8b34c7bc3bab3b6ac978c27104e47a74e86444e8522792b"
+    }
+  ],
+  "references": []
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Voice Generation"
+  short_description: "Generate authorized voice tracks through providers."
+  default_prompt: "Generate a voice track using an enabled provider and record its provenance."

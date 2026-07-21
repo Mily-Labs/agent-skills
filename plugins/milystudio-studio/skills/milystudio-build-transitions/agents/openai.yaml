@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Transitions"
+  short_description: "Design and apply controlled timeline transitions."
+  default_prompt: "Add restrained transitions that support the pacing of this edit."

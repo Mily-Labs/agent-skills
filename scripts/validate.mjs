@@ -5,6 +5,7 @@
 // frontmatter + reference links, plugin/skill sync drift, and `node --check` scripts.
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { join, resolve, dirname, relative, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
@@ -14,6 +15,7 @@ const errors = [];
 const err = (m) => errors.push(m);
 const rel = (p) => relative(root, p).split('\\').join('/');
 const isStr = (v) => typeof v === 'string' && v.trim().length > 0;
+const sha256 = (file) => createHash('sha256').update(readFileSync(file)).digest('hex');
 const SEMVER = /^\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$/;
 const IGNORE = new Set(['node_modules', '.git', 'lottie-player']);
 
@@ -126,6 +128,18 @@ for (const f of files.filter((f) => basename(f) === 'SKILL.md')) {
   }
 }
 
+// MilyStudio skills must include Codex UI metadata and no scaffold text.
+for (const f of files.filter((f) => basename(f) === 'SKILL.md' && basename(dirname(f)).startsWith('milystudio-'))) {
+  const at = rel(f);
+  const txt = readFileSync(f, 'utf8');
+  if (!existsSync(join(dirname(f), 'agents', 'openai.yaml'))) {
+    err(`${at}: agents/openai.yaml required`);
+  }
+  if (/\b(?:TODO|FIXME|replace with your instructions)\b/i.test(txt)) {
+    err(`${at}: unresolved scaffold text`);
+  }
+}
+
 // 7) sync drift: each plugin's bundled skill must equal the canonical skill
 function listRel(dir) {
   const out = [];
@@ -161,7 +175,37 @@ if (existsSync(pluginsDir)) {
   }
 }
 
-// 8) node --check every .mjs
+// Packaged agent collections: paths, hashes, and reference payloads.
+for (const f of files.filter((f) => /plugins\/milystudio-studio\/collections\/(studio|full)\.json$/.test(rel(f)))) {
+  const manifest = parsed.get(f); if (!manifest) continue;
+  const pluginRoot = dirname(dirname(f));
+  const at = rel(f);
+  if (manifest.schemaVersion !== 1) err(`${at}: schemaVersion must be 1`);
+  if (!Array.isArray(manifest.agents) || manifest.agents.length === 0) err(`${at}: agents[] required`);
+  for (const entry of manifest.agents || []) {
+    const target = resolve(pluginRoot, entry.path || '');
+    if (!isStr(entry.name) || !isStr(entry.path) || !/^[a-f0-9]{64}$/.test(entry.sha256 || '')) {
+      err(`${at}: invalid agent entry ${JSON.stringify(entry)}`);
+      continue;
+    }
+    if (!target.startsWith(pluginRoot) || !existsSync(target)) err(`${at}: missing agent ${entry.path}`);
+    else if (sha256(target) !== entry.sha256) err(`${at}: hash mismatch ${entry.path}`);
+  }
+  for (const refPack of manifest.references || []) {
+    const sourceRoot = resolve(pluginRoot, refPack.source || '');
+    if (!sourceRoot.startsWith(pluginRoot) || !existsSync(sourceRoot)) {
+      err(`${at}: missing reference source ${refPack.source}`);
+      continue;
+    }
+    for (const entry of refPack.files || []) {
+      const target = resolve(sourceRoot, entry.path || '');
+      if (!target.startsWith(sourceRoot) || !existsSync(target)) err(`${at}: missing reference ${entry.path}`);
+      else if (sha256(target) !== entry.sha256) err(`${at}: reference hash mismatch ${entry.path}`);
+    }
+  }
+}
+
+// node --check every .mjs
 for (const f of files.filter((f) => f.endsWith('.mjs'))) {
   const r = spawnSync(process.execPath, ['--check', f], { encoding: 'utf8' });
   if (r.status !== 0) err(`node --check failed: ${rel(f)}\n${(r.stderr || '').trim()}`);

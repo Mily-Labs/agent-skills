@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Caption Localization"
+  short_description: "Translate subtitles while preserving timing and meaning."
+  default_prompt: "Localize these subtitles and preserve timing, terminology, and reading speed."

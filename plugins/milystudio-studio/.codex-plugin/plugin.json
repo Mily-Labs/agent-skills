@@ -1,0 +1,43 @@
+{
+  "name": "milystudio-studio",
+  "version": "0.2.0",
+  "description": "A complete creator workflow pack for MilyStudio, including 29 editing skills and verified Codex agent collections.",
+  "author": {
+    "name": "Mily Labs",
+    "url": "https://github.com/Mily-Labs"
+  },
+  "homepage": "https://github.com/Mily-Labs/agent-skills/tree/main/plugins/milystudio-studio",
+  "repository": "https://github.com/Mily-Labs/agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "video-editing",
+    "audio-post",
+    "color-grading",
+    "captions",
+    "lottie",
+    "ffmpeg",
+    "creator-tools",
+    "subagents"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "MilyStudio Creator Stack",
+    "shortDescription": "Edit video, audio, captions, color, and motion with agents.",
+    "longDescription": "Twenty-nine workflow skills cover the complete MilyStudio production path from ingest and picture editing through color, audio, subtitles, dubbing, motion graphics, rendering, and independent QC. The plugin also carries verified studio and full Codex agent collections with a dry-run installer, collision detection, backups, and hash validation.",
+    "developerName": "Mily Labs",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Mily-Labs/agent-skills",
+    "brandColor": "#5B8CFF",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "defaultPrompt": [
+      "Install the MilyStudio studio agent collection safely.",
+      "Ingest this footage and build a clean first edit.",
+      "Review this final render and produce a QC report."
+    ]
+  }
+}

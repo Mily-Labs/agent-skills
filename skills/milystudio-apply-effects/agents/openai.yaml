@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Effects"
+  short_description: "Apply reversible video effects and generators."
+  default_prompt: "Apply effects that achieve this look while keeping the edit reversible."

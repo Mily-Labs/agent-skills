@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Media Ingest"
+  short_description: "Import, conform, relink, and proxy media."
+  default_prompt: "Import these media files, validate them, and create suitable proxies."

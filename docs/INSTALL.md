@@ -12,6 +12,7 @@ Type these in the Claude Code chat box (no terminal, no config files):
 ```
 /plugin marketplace add Mily-Labs/agent-skills
 /plugin install text-to-lottie-studio@mily-labs
+/plugin install milystudio-studio@mily-labs
 ```
 
 You can also browse it visually: type `/plugin` → **Marketplaces → Add** →
@@ -41,7 +42,8 @@ the whole install** — Codex's CLI has no separate `install` command.
 codex plugin marketplace add Mily-Labs/agent-skills
 ```
 
-Then **restart Codex**. Ask it for a Lottie animation to confirm the skill loaded.
+Then **restart Codex**. Ask it for a Lottie animation or a dry run of the
+MilyStudio `studio` agent collection to confirm the skills loaded.
 
 ### If `codex` is "not recognized" (desktop-app users)
 
@@ -73,6 +75,18 @@ codex plugin marketplace remove mily-labs
 ```
 
 ---
+
+## MilyStudio agent collection
+
+Ask the agent:
+
+```text
+Install the MilyStudio studio agent collection safely.
+```
+
+The first pass is read-only and reports installs, replacements, unchanged
+files, and references. Approve the second pass only after reviewing that
+report. The `full` collection installs the entire public swarm.
 
 ## After install — try it
 

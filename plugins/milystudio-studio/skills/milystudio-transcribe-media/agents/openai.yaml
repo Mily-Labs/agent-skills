@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Transcription"
+  short_description: "Transcribe and align speech with local engines."
+  default_prompt: "Transcribe this media locally and align words to the timeline."

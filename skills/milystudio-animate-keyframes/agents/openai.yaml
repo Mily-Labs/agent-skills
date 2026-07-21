@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Keyframe Animation"
+  short_description: "Animate transforms, masks, and effect parameters."
+  default_prompt: "Animate this layer with precise keyframes and natural easing."

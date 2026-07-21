@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Selects"
+  short_description: "Organize footage, metadata, markers, and selects."
+  default_prompt: "Organize this footage into bins and build a selects sequence."

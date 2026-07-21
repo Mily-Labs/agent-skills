@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Templates"
+  short_description: "Create reusable editing and delivery templates."
+  default_prompt: "Turn this finished sequence into a reusable MilyStudio template."

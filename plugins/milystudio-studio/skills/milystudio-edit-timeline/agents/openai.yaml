@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Timeline Editor"
+  short_description: "Perform precise revision-safe timeline editing."
+  default_prompt: "Edit this sequence into a clean first cut while preserving source media."

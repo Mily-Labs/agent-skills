@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Nested Sequences"
+  short_description: "Build and revise nested sequences safely."
+  default_prompt: "Create a reusable nested sequence from these timeline sections."

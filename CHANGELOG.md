@@ -7,6 +7,11 @@ All notable changes to this repository are documented here. The format is based 
 ## [Unreleased]
 
 ### Added
+- `milystudio-studio` with 29 creator workflow skills for editing, audio post,
+  color, captions, dubbing, motion, delivery, and QC.
+- Verified `studio` and `full` Codex agent collections, pinned reference files,
+  and a dry-run-first PowerShell installer with collision reports and backups.
+- MilyStudio entries in the existing Codex and Claude marketplace profiles.
 - Mily Labs brand icon for the `text-to-lottie-studio` plugin
   (`interface.composerIcon` + `interface.logo`); `validate.mjs` now checks that
   referenced icon/screenshot files exist.

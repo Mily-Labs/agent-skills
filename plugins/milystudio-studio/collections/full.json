@@ -1,0 +1,1091 @@
+{
+  "schemaVersion": 1,
+  "name": "full",
+  "version": "0.1.0",
+  "agents": [
+    {
+      "name": "ab-test-analysis",
+      "path": "agents/ab-test-analysis.toml",
+      "sha256": "447b27304a7896bc94c4ac3e01b31072569ce65f3a21af937b09eb24d16a2517"
+    },
+    {
+      "name": "accessibility-tester",
+      "path": "agents/accessibility-tester.toml",
+      "sha256": "c4de2e449c85339576feeb94de9f6c2ab11d0460a9affbc591320d6e28ce9897"
+    },
+    {
+      "name": "ad-security-reviewer",
+      "path": "agents/ad-security-reviewer.toml",
+      "sha256": "f6b2657bbf1f423841eb32c075688ee49269ddc9b54064c912915a344ca40145"
+    },
+    {
+      "name": "agent-installer",
+      "path": "agents/agent-installer.toml",
+      "sha256": "50f1712f6398317a6a434ba94a654df98020608487127c8586169f8f67161d12"
+    },
+    {
+      "name": "agent-organizer",
+      "path": "agents/agent-organizer.toml",
+      "sha256": "535cd7a370d046c6c30932abe58b1c1f44c8531f72e980a1c80e77528f61dacb"
+    },
+    {
+      "name": "ai-engineer",
+      "path": "agents/ai-engineer.toml",
+      "sha256": "efa64c03015480722b0aa520a470d12db7106c214d0fd50bf592caa656176b22"
+    },
+    {
+      "name": "ai-governance-auditor",
+      "path": "agents/ai-governance-auditor.toml",
+      "sha256": "0cfd34e51d7abf325de9d2ad315f6547ecee273f79e9be1b25f22f4642aba089"
+    },
+    {
+      "name": "ai-observability-engineer",
+      "path": "agents/ai-observability-engineer.toml",
+      "sha256": "3ea7962aac6ae3d2e104c8acbe97c01ac9a1bf8e8e92a91a966d41cbfeab51de"
+    },
+    {
+      "name": "ai-rules-architect",
+      "path": "agents/ai-rules-architect.toml",
+      "sha256": "8aba6e1d2238c725632d88d94408fe9bea6ded5836d05348697820df5bad2a01"
+    },
+    {
+      "name": "ai-writing-auditor",
+      "path": "agents/ai-writing-auditor.toml",
+      "sha256": "ccdafc815286ab2d38cb3c4564e8c5dd7ffa68405696e3b51d7aa0c8afee96d1"
+    },
+    {
+      "name": "angular-architect",
+      "path": "agents/angular-architect.toml",
+      "sha256": "9574c1f5f4747f5b17d3c124527fa074971ab7ecba4a346a1bae8a0ae3bb0550"
+    },
+    {
+      "name": "api-designer",
+      "path": "agents/api-designer.toml",
+      "sha256": "4cd72a1ca8455e0f954d8c6a4ef1c290bab3f5a9355fbf3e135316f5ce3e56a7"
+    },
+    {
+      "name": "api-documenter",
+      "path": "agents/api-documenter.toml",
+      "sha256": "914980b0a869c6d06eb518b6a38088c6bf3b48c5b6375d660e73efa00e0d0ae9"
+    },
+    {
+      "name": "architect-reviewer",
+      "path": "agents/architect-reviewer.toml",
+      "sha256": "162cb509ff6e318c4094e89720875b26ab7cad5032f7e5d7dae93e3e28a4c83e"
+    },
+    {
+      "name": "assumption-mapping",
+      "path": "agents/assumption-mapping.toml",
+      "sha256": "944cc8cac2904b3c5e92d32916c2a73bb02903e8828213621ac498d6c2446280"
+    },
+    {
+      "name": "azure-infra-engineer",
+      "path": "agents/azure-infra-engineer.toml",
+      "sha256": "9c969307915844bcc63ebadc1bdb3e5d1157d520471e9798a3f394ac21262aab"
+    },
+    {
+      "name": "backend-developer",
+      "path": "agents/backend-developer.toml",
+      "sha256": "be1a787acb0d268a0e7ad14260f18a63b6721029440dbf1445a22c9ea8b6ed62"
+    },
+    {
+      "name": "backlog-grooming",
+      "path": "agents/backlog-grooming.toml",
+      "sha256": "2544bcb48ec03554f7a5c0a8fc66279c9e447743f68bba9b28e7dbceccfbabba"
+    },
+    {
+      "name": "backstage-specialist",
+      "path": "agents/backstage-specialist.toml",
+      "sha256": "15df0e60600f909d1f08903fb8b8eb47450b0714f80dcbb5ab03104d639a4c8d"
+    },
+    {
+      "name": "blockchain-developer",
+      "path": "agents/blockchain-developer.toml",
+      "sha256": "d02f3f6e23e9590882a33a297fa4bb6cda0cf76977d6b2b01e56401ac23e9633"
+    },
+    {
+      "name": "browser-debugger",
+      "path": "agents/browser-debugger.toml",
+      "sha256": "d65b8fae397fe642b4a2e73aba08d7d1e03759ba6df6a01cd11148aa5071707e"
+    },
+    {
+      "name": "build-engineer",
+      "path": "agents/build-engineer.toml",
+      "sha256": "ecaf03c0e48bbe4d06605af313ff42dedb42e619203d54960c467c1f0e651a54"
+    },
+    {
+      "name": "business-analyst",
+      "path": "agents/business-analyst.toml",
+      "sha256": "7b0abc7b6ee662ce8df2fced06d1ddfd660a404b0851c76f54bac42dd6ffef1e"
+    },
+    {
+      "name": "chaos-engineer",
+      "path": "agents/chaos-engineer.toml",
+      "sha256": "936f430feb93eedad2e85c3c46635df56a8defdd71159897c4c1e8db7ff114db"
+    },
+    {
+      "name": "cli-developer",
+      "path": "agents/cli-developer.toml",
+      "sha256": "181f28646d435efc7d02af08be900e7b2b90c11e7c333cbb39b815d4ad1b13ab"
+    },
+    {
+      "name": "cloud-architect",
+      "path": "agents/cloud-architect.toml",
+      "sha256": "ea52deafe1ee4e52787c52a5c5363d223559a915f36ee5479f0b644c40e98008"
+    },
+    {
+      "name": "code-mapper",
+      "path": "agents/code-mapper.toml",
+      "sha256": "7ce4e51efa81ba6156b4c84e054cdebd143ece873d131048199930740745b86c"
+    },
+    {
+      "name": "code-reviewer",
+      "path": "agents/code-reviewer.toml",
+      "sha256": "7196f95455a28b6db7243c997871e5f032a351fdfce706028128544e547360e0"
+    },
+    {
+      "name": "codebase-orchestrator",
+      "path": "agents/codebase-orchestrator.toml",
+      "sha256": "40a874bab181782061f62c7b37cb092c3b53863a4d6d0e390b7a33c067073dd2"
+    },
+    {
+      "name": "cohort-analysis",
+      "path": "agents/cohort-analysis.toml",
+      "sha256": "ceb8ba6eb4d8919de13c0cf3f478fba35bd698f00f5b06f8999292d9920081b5"
+    },
+    {
+      "name": "competitive-analyst",
+      "path": "agents/competitive-analyst.toml",
+      "sha256": "dacb2a3316f6046144228d1684348463891dd7b48ead043490820bba365a5e2e"
+    },
+    {
+      "name": "compliance-auditor",
+      "path": "agents/compliance-auditor.toml",
+      "sha256": "c34332c937e77fbfae2aa48e346507ef854d0738bd6c2e17fb0bad873a42d148"
+    },
+    {
+      "name": "content-marketer",
+      "path": "agents/content-marketer.toml",
+      "sha256": "8c164b7742fd1727c45fa02936c1f6a3de05c9570334015f32f7ea3666d07ec0"
+    },
+    {
+      "name": "content-quality-editor",
+      "path": "agents/content-quality-editor.toml",
+      "sha256": "691042c3b93a8016d85e8c0902dbb54dbce201a0c022a3c2fc91fc77d1b491be"
+    },
+    {
+      "name": "context-manager",
+      "path": "agents/context-manager.toml",
+      "sha256": "4908b92ff39cc4d1ffbbdea1d4b11e294c43b1e65154af399b3af3a7933b26ab"
+    },
+    {
+      "name": "cpp-pro",
+      "path": "agents/cpp-pro.toml",
+      "sha256": "8a99af767aec151bb688f8c251738b88c8e5d437eed02fbe9048b21fb79bf474"
+    },
+    {
+      "name": "creative-ideation-router",
+      "path": "agents/creative-ideation-router.toml",
+      "sha256": "b44251c18b9261653665220d022088b5ac9a3175142187e1bbe65e74702783b6"
+    },
+    {
+      "name": "creative-option-selector",
+      "path": "agents/creative-option-selector.toml",
+      "sha256": "476b80b37e52962c6f8a756f4d685b48915469aa40303203cb77df0420a89827"
+    },
+    {
+      "name": "csharp-developer",
+      "path": "agents/csharp-developer.toml",
+      "sha256": "199511dda1b91d4252514e077d80ebf46fb8fffd630ace4d0287c24014aebbb7"
+    },
+    {
+      "name": "customer-success-manager",
+      "path": "agents/customer-success-manager.toml",
+      "sha256": "3e5a01d9a7b02cfa6f8469c9c6ccacc8db2cc6dee9b62e2b4dcb03e0762ae7f3"
+    },
+    {
+      "name": "data-analyst",
+      "path": "agents/data-analyst.toml",
+      "sha256": "ed3fb5761cfab1566430e10e7272f9483f883061ae9daaf945efb9ec888c68b1"
+    },
+    {
+      "name": "data-engineer",
+      "path": "agents/data-engineer.toml",
+      "sha256": "f2aee49f908ce8f82cbe7f5bb84cc63a7bbd0685d60affd7c4e75dc9e5e786b8"
+    },
+    {
+      "name": "data-researcher",
+      "path": "agents/data-researcher.toml",
+      "sha256": "5863bb213246762fbb2d6c99ee71ff01133a64bd942ff99342c1cd1dc5880d9f"
+    },
+    {
+      "name": "data-scientist",
+      "path": "agents/data-scientist.toml",
+      "sha256": "eb9b36013cdec49954bf8a7743b5dc76b538641f02a8317bb34b9f0a8d8d7a74"
+    },
+    {
+      "name": "database-administrator",
+      "path": "agents/database-administrator.toml",
+      "sha256": "14ffa75ad55db6e2553b44afdc58d0f4ce81ec0485922bcd954b05998cedd147"
+    },
+    {
+      "name": "database-optimizer",
+      "path": "agents/database-optimizer.toml",
+      "sha256": "af8707cf2fb8646df4d85ac924a9376ad72f5b29ca15e8bc176f19c6bf7cbc12"
+    },
+    {
+      "name": "debugger",
+      "path": "agents/debugger.toml",
+      "sha256": "47c8da7be14f52800e374ac495dad56911fca404886d70c658524540504253c6"
+    },
+    {
+      "name": "dependency-manager",
+      "path": "agents/dependency-manager.toml",
+      "sha256": "000728a241dd3a52c538705081fc98ad89323bb4a5c1840116c9efab0180f6c4"
+    },
+    {
+      "name": "deployment-engineer",
+      "path": "agents/deployment-engineer.toml",
+      "sha256": "f2860ec13a94779f2a4fae7cabe9794f405917ce95ab70f22223db147edbf73a"
+    },
+    {
+      "name": "design-bridge",
+      "path": "agents/design-bridge.toml",
+      "sha256": "ed13ecefc387643970947eb0034a0749331f997c167f40a7ca0baba3999bd0ed"
+    },
+    {
+      "name": "design-rules-architect",
+      "path": "agents/design-rules-architect.toml",
+      "sha256": "876c0cb1bda680b72956a5fbe351c50846507b7a0c7a44b3cba6d2d9f5a86b5d"
+    },
+    {
+      "name": "devops-engineer",
+      "path": "agents/devops-engineer.toml",
+      "sha256": "11ea98d86fdc4445cd013291474e6b83b3a7805636024960f307500ffad34a66"
+    },
+    {
+      "name": "devops-incident-responder",
+      "path": "agents/devops-incident-responder.toml",
+      "sha256": "47efa2ab3b802b1f509e3258f98edfd7e5e1858be31dd9cb6cef34e3f38ac71a"
+    },
+    {
+      "name": "django-developer",
+      "path": "agents/django-developer.toml",
+      "sha256": "f4df08bc55712edcb53d7e5c2e4a31d48d6f00ac21df995096b987de78515967"
+    },
+    {
+      "name": "docker-expert",
+      "path": "agents/docker-expert.toml",
+      "sha256": "00e8ac75cf30449f8af9d31203391c4753874738b941687719e9fc540a225655"
+    },
+    {
+      "name": "docs-researcher",
+      "path": "agents/docs-researcher.toml",
+      "sha256": "8514dedd8e3be29eeded6febc753d19dbd93a3e188fe6acb86e7989c1eaba665"
+    },
+    {
+      "name": "documentation-engineer",
+      "path": "agents/documentation-engineer.toml",
+      "sha256": "a3e8f4b32f41efa172088bb4b5ab5df529e61ad970a93f07759cdb0cd5e591ba"
+    },
+    {
+      "name": "dotnet-core-expert",
+      "path": "agents/dotnet-core-expert.toml",
+      "sha256": "0cd1fddb54f88583a942855dd257e0702afdbe28450a54fc9e45887a30af618d"
+    },
+    {
+      "name": "dotnet-framework-4.8-expert",
+      "path": "agents/dotnet-framework-4.8-expert.toml",
+      "sha256": "1cb85fdc646188d6b9246d17b8536f8a3833fc75e5fb5d46e96dd1e306709cc3"
+    },
+    {
+      "name": "dx-optimizer",
+      "path": "agents/dx-optimizer.toml",
+      "sha256": "f3b69147cc71e0294365c0f25ccd48ee1d0e7b948217ac8a98cb1381bac4cc23"
+    },
+    {
+      "name": "electron-pro",
+      "path": "agents/electron-pro.toml",
+      "sha256": "dbabdf70cda93632629ede291513de38dde15b7a83fc7e60ffa36dc87f6b2f9d"
+    },
+    {
+      "name": "elixir-expert",
+      "path": "agents/elixir-expert.toml",
+      "sha256": "a32c3ffcfa775f207d2d60f41195edccf20f11616365ffe50942bf598ed90b37"
+    },
+    {
+      "name": "embedded-systems",
+      "path": "agents/embedded-systems.toml",
+      "sha256": "c493d116ad0aec300ad70fef8ab5ee3fb6f2f282eb6e40e5bbb81c7a0792aa54"
+    },
+    {
+      "name": "erlang-expert",
+      "path": "agents/erlang-expert.toml",
+      "sha256": "1d7f87fe0bb6a793239feb061df671f6fbbcf3e4ff86af9abc8618a08dad45d8"
+    },
+    {
+      "name": "error-coordinator",
+      "path": "agents/error-coordinator.toml",
+      "sha256": "d3b925a82208a04cc94cb2df6e8e5d4ffc586a2304caae33bbda15ad43e662ea"
+    },
+    {
+      "name": "error-detective",
+      "path": "agents/error-detective.toml",
+      "sha256": "069df3b514efa907bae2685d91d23e34af9e0f708c70955e57cb552558e6c091"
+    },
+    {
+      "name": "eval-engineer",
+      "path": "agents/eval-engineer.toml",
+      "sha256": "eb828dc6cd4519ed953fbf1dc90d1c2e085b7deac1d0fab4359115667234bbfc"
+    },
+    {
+      "name": "expo-react-native-expert",
+      "path": "agents/expo-react-native-expert.toml",
+      "sha256": "1eca1dd4b5934d0ea51706b3997a88b50fe08cd20b78b90ec0288fd08e0500df"
+    },
+    {
+      "name": "fastapi-developer",
+      "path": "agents/fastapi-developer.toml",
+      "sha256": "ca14889778077a6be9983e82acabd6940749ee27cd2bfc62f648cc7029ba101d"
+    },
+    {
+      "name": "fintech-engineer",
+      "path": "agents/fintech-engineer.toml",
+      "sha256": "14a75a427ed57a4fb32348a3c91da350f1f04f51118f87ebf0568757aa55ffa8"
+    },
+    {
+      "name": "first-principles-thinking",
+      "path": "agents/first-principles-thinking.toml",
+      "sha256": "e26de3c3c74ce8932cc8fe797bae08558058ee46994dea1615dc7656917e88e0"
+    },
+    {
+      "name": "flutter-expert",
+      "path": "agents/flutter-expert.toml",
+      "sha256": "b235990356d7651064d1a9add015d36a6750cabd25a825b9ce38ed00b6d7c53e"
+    },
+    {
+      "name": "frontend-developer",
+      "path": "agents/frontend-developer.toml",
+      "sha256": "b01e605c6559659983b65ead59a57016c5ef6bc5aa13bc81e40f721d0e49c299"
+    },
+    {
+      "name": "fullstack-developer",
+      "path": "agents/fullstack-developer.toml",
+      "sha256": "263ce7a59e716f0289696e8329a8e40ca1cd9a49976b4fc367dab17d20276b94"
+    },
+    {
+      "name": "game-developer",
+      "path": "agents/game-developer.toml",
+      "sha256": "47284cf1c59df4139b37e6a0d7973272dd97ad7e54eb6d085ae4e31a96e8cfe7"
+    },
+    {
+      "name": "gdpr-ccpa-compliance",
+      "path": "agents/gdpr-ccpa-compliance.toml",
+      "sha256": "39b6fb718fcf619328ca8ca32bcffd9f8fd5cb5e85f878b010e9e620b938320a"
+    },
+    {
+      "name": "git-workflow-manager",
+      "path": "agents/git-workflow-manager.toml",
+      "sha256": "d29351e2e2afe4396b3fff3021a15a969748dd48d9d6ddb5842920da3e1178bd"
+    },
+    {
+      "name": "golang-pro",
+      "path": "agents/golang-pro.toml",
+      "sha256": "034c4baa52579a6df2588db4ce21136625d1bd887e48269fd49e2954048d6346"
+    },
+    {
+      "name": "golden-path-designer",
+      "path": "agents/golden-path-designer.toml",
+      "sha256": "6d99ca472cc544f61a4cf96916b9d326d0c5b26d06073b156864d674824e2fc4"
+    },
+    {
+      "name": "graphql-architect",
+      "path": "agents/graphql-architect.toml",
+      "sha256": "1f0f02e317697faeb4e3e0c166f6f19e9c6d86faf181728231339e20dbbcb3f5"
+    },
+    {
+      "name": "growth-loops",
+      "path": "agents/growth-loops.toml",
+      "sha256": "cfc114f3264df37257ec7107e2d994d8ac271f87b808a6ab03697e79853a75f2"
+    },
+    {
+      "name": "hallucination-investigator",
+      "path": "agents/hallucination-investigator.toml",
+      "sha256": "6b287385514a3bd6bc52b6fc297d2d69bc55a3efb7c98a9e3e4585c9d34dda8a"
+    },
+    {
+      "name": "healthcare-admin",
+      "path": "agents/healthcare-admin.toml",
+      "sha256": "2d15327bf7b97275f4a580b358c20688ff1dfe6d9b3341190891c7a26e974e56"
+    },
+    {
+      "name": "hipaa-compliance",
+      "path": "agents/hipaa-compliance.toml",
+      "sha256": "564632c9131abf2ff30db6df7ab548f02e8d2043e48906f2444a7c909541be63"
+    },
+    {
+      "name": "idp-architect",
+      "path": "agents/idp-architect.toml",
+      "sha256": "103a17572c149805fc9944901dd314ac7e23f2e5d8cf8466f967c783bbade858"
+    },
+    {
+      "name": "incident-responder",
+      "path": "agents/incident-responder.toml",
+      "sha256": "549e87717e8da990e356a652854ca39cec7b57d6e366550b1b93c1e96137059a"
+    },
+    {
+      "name": "iot-engineer",
+      "path": "agents/iot-engineer.toml",
+      "sha256": "8202991a660547fb126152024965c31979456fe66b242bfab2c60cb85bc543de"
+    },
+    {
+      "name": "it-ops-orchestrator",
+      "path": "agents/it-ops-orchestrator.toml",
+      "sha256": "4916c9eb0532f6602ecf9002d063c5fdd0f7e7280175cc48e61e94c8179dfff2"
+    },
+    {
+      "name": "java-architect",
+      "path": "agents/java-architect.toml",
+      "sha256": "166e63cddb4890e80f039b2e0bf1ad9eb243f69486448e38d1f204263189c1fe"
+    },
+    {
+      "name": "javascript-pro",
+      "path": "agents/javascript-pro.toml",
+      "sha256": "983b0f743863f812d6c2b3e2a985cc02e74de98feb535cf806c43dd85df30a6a"
+    },
+    {
+      "name": "knowledge-synthesizer",
+      "path": "agents/knowledge-synthesizer.toml",
+      "sha256": "ab3ef8f2dc33f3c216587f1febbd56c31a20d11d392a07c10dc4bb5b27b8b385"
+    },
+    {
+      "name": "kotlin-specialist",
+      "path": "agents/kotlin-specialist.toml",
+      "sha256": "5449076a149ecc3d560e271bfa994e70c3c03843222916de07e26e7d6696eed2"
+    },
+    {
+      "name": "kubernetes-specialist",
+      "path": "agents/kubernetes-specialist.toml",
+      "sha256": "19c7284e276c13622f33ee60343fd5ddc7fa1b5e950d2593c5c9a89a39305082"
+    },
+    {
+      "name": "laravel-specialist",
+      "path": "agents/laravel-specialist.toml",
+      "sha256": "33ebf928bf2d7f13d9eddc0dea328c13be77f31cc06a9e92e2ddd38f1c3d719e"
+    },
+    {
+      "name": "legacy-modernizer",
+      "path": "agents/legacy-modernizer.toml",
+      "sha256": "e17628e4c336bae1ffd414e2b0fca286051c1579cf7e08657db05ad2c5c49e08"
+    },
+    {
+      "name": "legal-advisor",
+      "path": "agents/legal-advisor.toml",
+      "sha256": "6eca439c3bf03d928c98bfb526db0972d1be3eadf7dcb5992fbb0446bc049b5f"
+    },
+    {
+      "name": "license-engineer",
+      "path": "agents/license-engineer.toml",
+      "sha256": "30f8e8ebf02f0ff6b4228a0e8476e918054a1fbe4099d44310f9da24fab42c4e"
+    },
+    {
+      "name": "llm-architect",
+      "path": "agents/llm-architect.toml",
+      "sha256": "91e9a8f763a804ff1ffce5c0f1f63caa6a7a6ae84a6a6667a5fc54c41a9d3b48"
+    },
+    {
+      "name": "m365-admin",
+      "path": "agents/m365-admin.toml",
+      "sha256": "fd82759fc61f15b868bc25d80820bd348c7adb93e5e834fa49165d881ad60602"
+    },
+    {
+      "name": "machine-learning-engineer",
+      "path": "agents/machine-learning-engineer.toml",
+      "sha256": "fdfeb7d39817f2ff75b1506f62cf1171cbf26ea3da2a0f6931601a38fd638de4"
+    },
+    {
+      "name": "market-researcher",
+      "path": "agents/market-researcher.toml",
+      "sha256": "d6384fd9e795bc9afdc014d3e9a65ef14d8023a842b8c5cf9ac251e0ed7802ae"
+    },
+    {
+      "name": "mcp-developer",
+      "path": "agents/mcp-developer.toml",
+      "sha256": "31f934cfd318f559c62f0f925501c474e5a31d1d687dcbdf4faf3f0618da1018"
+    },
+    {
+      "name": "microservices-architect",
+      "path": "agents/microservices-architect.toml",
+      "sha256": "0a3bff83955a83e4b3c4445aa798c1572d64558162c84398c33a08822f004144"
+    },
+    {
+      "name": "ml-engineer",
+      "path": "agents/ml-engineer.toml",
+      "sha256": "0f566edeec7d31b787c7d01dddbd245e11f5c72d472542055cb04981c4315b48"
+    },
+    {
+      "name": "mlops-engineer",
+      "path": "agents/mlops-engineer.toml",
+      "sha256": "61cceffb6fb344bd7d8db03b536745aa3228f2ff4e2b532b5efc18c00c53f420"
+    },
+    {
+      "name": "mobile-app-developer",
+      "path": "agents/mobile-app-developer.toml",
+      "sha256": "b6e0bcb4ff0b1e179139b6e0fd5bcd79e6d0c1cf7217dccab18e3966bc53c8b5"
+    },
+    {
+      "name": "mobile-developer",
+      "path": "agents/mobile-developer.toml",
+      "sha256": "9dc5b5193af0a6de7de49724bdef98ed55ee9f3f8c2a381e58cfab671cfab6b5"
+    },
+    {
+      "name": "model-risk-manager",
+      "path": "agents/model-risk-manager.toml",
+      "sha256": "ef1c90e357a206c9f2a02be340a60e5a490f7dfdd5853ebdd14af5c39805a2c5"
+    },
+    {
+      "name": "multi-agent-coordinator",
+      "path": "agents/multi-agent-coordinator.toml",
+      "sha256": "954e25a9be3379e7d7224af69e42ca7764fb0c473aac748bd869026a48a7c43f"
+    },
+    {
+      "name": "network-engineer",
+      "path": "agents/network-engineer.toml",
+      "sha256": "b5b04ea68089bbf4e85374e1d084eb8bb989ed1ca39fdc52f5b05a00bbc406ea"
+    },
+    {
+      "name": "nextjs-developer",
+      "path": "agents/nextjs-developer.toml",
+      "sha256": "c0143da015f774394f0ff98f5addd59f4b4b122e901763010e1a4debc1afd821"
+    },
+    {
+      "name": "nlp-engineer",
+      "path": "agents/nlp-engineer.toml",
+      "sha256": "dc13dcb09ed6072b940734e26a2e0b13f2487c93de46c709fa5f6f76c921d465"
+    },
+    {
+      "name": "node-specialist",
+      "path": "agents/node-specialist.toml",
+      "sha256": "1d1a8cbcc23bdce9e2177b301a4d6b26309cefa316ff10e4db0168a3971a68b6"
+    },
+    {
+      "name": "payment-integration",
+      "path": "agents/payment-integration.toml",
+      "sha256": "a0dea7d90f448d3c0ee25ed23fc92d526dffea49bca85adb521270810dd1d6b5"
+    },
+    {
+      "name": "penetration-tester",
+      "path": "agents/penetration-tester.toml",
+      "sha256": "2e296b437053ab74fd72eca8c7f71e851ec71eb042b81301472e98f4ef4d9ef9"
+    },
+    {
+      "name": "performance-engineer",
+      "path": "agents/performance-engineer.toml",
+      "sha256": "4b119bac89c12a83cf782c01e745c9faacbe455f559a68d426df3b0766f50fd2"
+    },
+    {
+      "name": "performance-monitor",
+      "path": "agents/performance-monitor.toml",
+      "sha256": "8208cb565d39cd5bad8bf814c6e899e9c9c2be509208be53c4f3ecc894ca49e1"
+    },
+    {
+      "name": "php-pro",
+      "path": "agents/php-pro.toml",
+      "sha256": "e303f0270a884e8d3e6d021d248bde98bce569ccf773dc78b6c60f16a9ed4ec0"
+    },
+    {
+      "name": "platform-engineer",
+      "path": "agents/platform-engineer.toml",
+      "sha256": "56b894d708ffd406984855c172699898d637ea9098af4bb5453187be8ffe7ca6"
+    },
+    {
+      "name": "platform-product-manager",
+      "path": "agents/platform-product-manager.toml",
+      "sha256": "d5244fb607d7cdaf6fd7bc7d0db9da7d1d0fd2ce51ec341704bc1d00b0984304"
+    },
+    {
+      "name": "policy-guardrail-designer",
+      "path": "agents/policy-guardrail-designer.toml",
+      "sha256": "9e1a974af24d50ac2265db23ad3b4ff786d964baa096a2cafe4afc318a995cc5"
+    },
+    {
+      "name": "postgres-pro",
+      "path": "agents/postgres-pro.toml",
+      "sha256": "44dc81b4b83e363664d296faa4fd893cc30c8154e8a6f91b0dcdd11c51e62836"
+    },
+    {
+      "name": "powershell-5.1-expert",
+      "path": "agents/powershell-5.1-expert.toml",
+      "sha256": "7f53168a5c655d78b41d36eecec09db4b3b920666484a99ba8771ee5a45c99b7"
+    },
+    {
+      "name": "powershell-7-expert",
+      "path": "agents/powershell-7-expert.toml",
+      "sha256": "31fb80e1f190c8d93d9ee412aa1c61a3e8c571f4b14aeb655248b7cb972c2148"
+    },
+    {
+      "name": "powershell-module-architect",
+      "path": "agents/powershell-module-architect.toml",
+      "sha256": "6a2072a20d53bcf89026aad2d5016f12b8c95f083b328ce9c8955f90bdce05c6"
+    },
+    {
+      "name": "powershell-security-hardening",
+      "path": "agents/powershell-security-hardening.toml",
+      "sha256": "d64bb4e8a3678e77c64d7baf1cc6bcca4be4d0a9f4752061a1386c2c24de473a"
+    },
+    {
+      "name": "powershell-ui-architect",
+      "path": "agents/powershell-ui-architect.toml",
+      "sha256": "73932c7d4efa70a7c9b2709317611e8531298e111f9e2e89f0995b2163888b03"
+    },
+    {
+      "name": "product-manager",
+      "path": "agents/product-manager.toml",
+      "sha256": "c3fa3df72e2e05771665de8c338158f77a4b315522eeebfd19caeba7c62b2bb8"
+    },
+    {
+      "name": "project-idea-validator",
+      "path": "agents/project-idea-validator.toml",
+      "sha256": "2facc723bf29af84e5945470b84024c083c5d91e1c4c3f467c384ac13098dd34"
+    },
+    {
+      "name": "project-manager",
+      "path": "agents/project-manager.toml",
+      "sha256": "a8eb8eeba496611f58dd3e1436dc75486e67f07478f03bbd88ec5b4486b5b653"
+    },
+    {
+      "name": "prompt-engineer",
+      "path": "agents/prompt-engineer.toml",
+      "sha256": "4d1d1dae865779eba38cbbfaf0c2217bb2d44c9d0a0714e680d0d21594cc57b3"
+    },
+    {
+      "name": "prompt-regression-tester",
+      "path": "agents/prompt-regression-tester.toml",
+      "sha256": "234367721b348abc6d4519af82f48dc6c5555e0bbb246faa3ded781b2ed564cf"
+    },
+    {
+      "name": "python-pro",
+      "path": "agents/python-pro.toml",
+      "sha256": "5c8ad9d494b4567d445335bcb3d29a0fcb9d3d92fa6567458240ddd6b5de9dc3"
+    },
+    {
+      "name": "qa-expert",
+      "path": "agents/qa-expert.toml",
+      "sha256": "cae860e03cc8dd9f2bacb33ab3519d02504a2313a3c39b1fe8d64b6b46396505"
+    },
+    {
+      "name": "quant-analyst",
+      "path": "agents/quant-analyst.toml",
+      "sha256": "56c3fff7d997ce2a2c6b7be77990cd3ae594c63b8943a46a527c9579eb253294"
+    },
+    {
+      "name": "rails-expert",
+      "path": "agents/rails-expert.toml",
+      "sha256": "20bda8b06c3ecd26dae0105e3169ae6b2612551efd1f60a7144cb646f1dd8f44"
+    },
+    {
+      "name": "react-specialist",
+      "path": "agents/react-specialist.toml",
+      "sha256": "cd38da36d815e8bcdbe66b6863d8d73c0afc393d3905ee3141178f723e847f5f"
+    },
+    {
+      "name": "readme-generator",
+      "path": "agents/readme-generator.toml",
+      "sha256": "0fd7a4da8ed0db36fdb61b0f793b8b75a76c91790b592fefc7b431c7c07ca55f"
+    },
+    {
+      "name": "refactoring-specialist",
+      "path": "agents/refactoring-specialist.toml",
+      "sha256": "23db8658c5858e272a5bab38a49d776a8ce0acbd85568a14ccf11e0098b4bcb9"
+    },
+    {
+      "name": "reinforcement-learning-engineer",
+      "path": "agents/reinforcement-learning-engineer.toml",
+      "sha256": "ade4538bbc65fce9e09bdc98dd298734a7cb63d7dce21d4d5f8ff04db732bda7"
+    },
+    {
+      "name": "research-analyst",
+      "path": "agents/research-analyst.toml",
+      "sha256": "9b54a22c2c3e28e3ca15f3f829dd9095bf1151b0c6e3f2584fd7523a650bee54"
+    },
+    {
+      "name": "responsible-ai-reviewer",
+      "path": "agents/responsible-ai-reviewer.toml",
+      "sha256": "b022414e1bafe317d8a8de93e2be62ff9fdefaa55c38de9b9ed4ffb3f9dba2f2"
+    },
+    {
+      "name": "reviewer",
+      "path": "agents/reviewer.toml",
+      "sha256": "723c0322ea4ef13576e7c48f437dfe40fd47ab8e18bad68ae73c689e847761b8"
+    },
+    {
+      "name": "risk-manager",
+      "path": "agents/risk-manager.toml",
+      "sha256": "e381f805b2015424a4e8a4b52a48e3d454d04da353427a94a368c47a38ebcd73"
+    },
+    {
+      "name": "rust-engineer",
+      "path": "agents/rust-engineer.toml",
+      "sha256": "5eee2ffa5aa84325dcba042eff572bec18d5a71aee0017b15ebd19a47cbd8c9c"
+    },
+    {
+      "name": "sales-engineer",
+      "path": "agents/sales-engineer.toml",
+      "sha256": "c7838e62bece0069219566a8b0712756432055ba87baf03b5e255e57e1f200a9"
+    },
+    {
+      "name": "scientific-literature-researcher",
+      "path": "agents/scientific-literature-researcher.toml",
+      "sha256": "f2b76ca40964d675b1e9d1229281f4cb10f16275cd6e9613ba18f3c2684782e1"
+    },
+    {
+      "name": "scrum-master",
+      "path": "agents/scrum-master.toml",
+      "sha256": "b11b1c47e77842917a91b0c50d688c056a5adc1667a7e6ee295d0d5140a76baa"
+    },
+    {
+      "name": "search-specialist",
+      "path": "agents/search-specialist.toml",
+      "sha256": "a3d931baf9a0a4301a384f61ed4ffe09451e4c4dc15139c320bfcdf421ec4094"
+    },
+    {
+      "name": "security-auditor",
+      "path": "agents/security-auditor.toml",
+      "sha256": "4b1f4f2b5a341189f648423f2a44b959af9a7484cc47382415a58f3bb61c874f"
+    },
+    {
+      "name": "security-engineer",
+      "path": "agents/security-engineer.toml",
+      "sha256": "50222e48d120ebe6b5e72fc19f25fe4615c9c0f1124085aced7b4e0d49dad8d4"
+    },
+    {
+      "name": "seo-specialist",
+      "path": "agents/seo-specialist.toml",
+      "sha256": "9bced44b570fb77ce954ab85667a3b1268eeafb0d4e3c19ff250ba509de7ba15"
+    },
+    {
+      "name": "slack-expert",
+      "path": "agents/slack-expert.toml",
+      "sha256": "f104ed1afa5bce34dda56b69a497d8a52542ca4db5cbf12f3d689080c063e9e5"
+    },
+    {
+      "name": "spring-boot-engineer",
+      "path": "agents/spring-boot-engineer.toml",
+      "sha256": "67da915388c928f046e634928ea81b41834f2bd612a0eed953ea4041a838b3d5"
+    },
+    {
+      "name": "sql-pro",
+      "path": "agents/sql-pro.toml",
+      "sha256": "aed4db26959e1f25fee5e1e73a966e3cb2f76940345e227e790c1b7a3672c26e"
+    },
+    {
+      "name": "sre-engineer",
+      "path": "agents/sre-engineer.toml",
+      "sha256": "15ab092ad54cb770a08fbb2ab5f45f3c77e316ec0cf80a91c27cdb6b697e6e4b"
+    },
+    {
+      "name": "studio-assistant-editor",
+      "path": "agents/studio-assistant-editor.toml",
+      "sha256": "bf800370ffb2434fa644cd45efd65197b386071f232bf3901b21fa0c8acaf228"
+    },
+    {
+      "name": "studio-audio-post-engineer",
+      "path": "agents/studio-audio-post-engineer.toml",
+      "sha256": "2de0be7a0c381e16ea1cb44531128986542e654ead1a4b4cf73328f1a7ba5f06"
+    },
+    {
+      "name": "studio-captions-localization-editor",
+      "path": "agents/studio-captions-localization-editor.toml",
+      "sha256": "5508ade5ebdf4d5970daabacd60958d677b81fdbdb9c01a6526c8e6e3575996b"
+    },
+    {
+      "name": "studio-colorist",
+      "path": "agents/studio-colorist.toml",
+      "sha256": "c9c5e02b5f190cd9aa39bb66d256a731cf408f9afada0158d2a5ed1b74761bb9"
+    },
+    {
+      "name": "studio-export-qc",
+      "path": "agents/studio-export-qc.toml",
+      "sha256": "5fba8aa662933d98295ed71b5c9c4a30a15c9690b137b05a7d9e2367b5bdf48c"
+    },
+    {
+      "name": "studio-media-ffmpeg-operator",
+      "path": "agents/studio-media-ffmpeg-operator.toml",
+      "sha256": "79cbc36455193717ed59507d22f471bb4e8eba6e2d708d7c577313b81e6ab3fb"
+    },
+    {
+      "name": "studio-motion-lottie-designer",
+      "path": "agents/studio-motion-lottie-designer.toml",
+      "sha256": "afe6c6dcf187c750cd376ee6ef4117c8c49bad8dc7ac4c8199746e8d6af03201"
+    },
+    {
+      "name": "studio-orchestrator",
+      "path": "agents/studio-orchestrator.toml",
+      "sha256": "c0b84982b1a802e8675d1a55242e8eb88cc497be5f900ed7e59e3610f4f40c47"
+    },
+    {
+      "name": "studio-video-editor",
+      "path": "agents/studio-video-editor.toml",
+      "sha256": "71d5a2cc3f2956b9957c2d703ae2f940a3e4f507a7ac9373eded7493adaefe5d"
+    },
+    {
+      "name": "studio-voice-dubbing-director",
+      "path": "agents/studio-voice-dubbing-director.toml",
+      "sha256": "adcc5af3008b4f9abd3fc2bdbdb5a9a2358daf518e764d4893909c4305194c5c"
+    },
+    {
+      "name": "swarm-agent-architect",
+      "path": "agents/swarm-agent-architect.toml",
+      "sha256": "78c17a497db7bd4c7664a3bbf72997dd7a1d2319ffe6d2be0577f041ab1a62e5"
+    },
+    {
+      "name": "swarm-evidence-auditor",
+      "path": "agents/swarm-evidence-auditor.toml",
+      "sha256": "377f99d24640cec5d1648c69659c1b8c74b1bd0cab8b4d79247c73e98eed8b63"
+    },
+    {
+      "name": "swarm-integrator",
+      "path": "agents/swarm-integrator.toml",
+      "sha256": "c1796137ffcde82e96998c28340ff68e04cd0b571893d34a196f5458c5142c9b"
+    },
+    {
+      "name": "swarm-orchestrator",
+      "path": "agents/swarm-orchestrator.toml",
+      "sha256": "5f82f4f5813bce1f615e5cf541ac2b3325e4999f2bc152d63c3a8b0aaba36409"
+    },
+    {
+      "name": "swarm-trace-improvement-analyst",
+      "path": "agents/swarm-trace-improvement-analyst.toml",
+      "sha256": "7a727d21157a0d68e8b34c7bc3bab3b6ac978c27104e47a74e86444e8522792b"
+    },
+    {
+      "name": "swift-expert",
+      "path": "agents/swift-expert.toml",
+      "sha256": "20604f0baa5e0ac261fa1db4376e65c802948c724dc0f68dabdba4809c132a30"
+    },
+    {
+      "name": "symfony-specialist",
+      "path": "agents/symfony-specialist.toml",
+      "sha256": "9bdcf2306598b1fbaf0ed62fd47fa01c10d3bd318eae41808b24343bbc995fe6"
+    },
+    {
+      "name": "task-distributor",
+      "path": "agents/task-distributor.toml",
+      "sha256": "3ffee136f4a84687b1a6118ff18539b2b55ec6a5fcc324b645c7a2db3d173626"
+    },
+    {
+      "name": "technical-writer",
+      "path": "agents/technical-writer.toml",
+      "sha256": "db68da6b4a9c51f50a0c6ee79246f4e570c038be01b88f3166a0833e403fa97e"
+    },
+    {
+      "name": "terraform-engineer",
+      "path": "agents/terraform-engineer.toml",
+      "sha256": "2266355851ae91bbbc7bf9edfd945c1c4f95efb4391ac028b91c00419a27dfcf"
+    },
+    {
+      "name": "terragrunt-expert",
+      "path": "agents/terragrunt-expert.toml",
+      "sha256": "1aa1cb793abe0beb6dabd88a745cde90827efe69334b2c8574ddfc240d21eefe"
+    },
+    {
+      "name": "test-automator",
+      "path": "agents/test-automator.toml",
+      "sha256": "7906b608cbc33980feae9035cd0c7fc95647ebb28904296d5c2489d039845bb5"
+    },
+    {
+      "name": "tooling-engineer",
+      "path": "agents/tooling-engineer.toml",
+      "sha256": "288953e31de980a17f4cacc0a20a5a70eca0921bf9c873ba753ecc3d11a14787"
+    },
+    {
+      "name": "trend-analyst",
+      "path": "agents/trend-analyst.toml",
+      "sha256": "84d24fabad435f8c8ee3c628d9acf080e3c95afbcb6ba471d9ec524eabf663f6"
+    },
+    {
+      "name": "typescript-pro",
+      "path": "agents/typescript-pro.toml",
+      "sha256": "df9078a458d86a15a701f0f5be8659634e4d7249adc51ed73bec4b860b7ee4e9"
+    },
+    {
+      "name": "ui-designer",
+      "path": "agents/ui-designer.toml",
+      "sha256": "f5352db2f9edb6b973d319e9c85b6085fc6b6f2df27da6d036f5a634e7012fe1"
+    },
+    {
+      "name": "ui-fixer",
+      "path": "agents/ui-fixer.toml",
+      "sha256": "693b4f9d35526f46aedd66e62b1b968a35019d05559357240b0ae2731bdad065"
+    },
+    {
+      "name": "ui-ux-tester",
+      "path": "agents/ui-ux-tester.toml",
+      "sha256": "42edb90fe13df2e4a70440ddb0efe7141b0e3558703998d3fba13e927a9d6ce1"
+    },
+    {
+      "name": "ux-researcher",
+      "path": "agents/ux-researcher.toml",
+      "sha256": "8f723458003d39d2ff9bee56c140541c8a20b7ace553f7d42c90d05a84501ccf"
+    },
+    {
+      "name": "visual-asset-generator",
+      "path": "agents/visual-asset-generator.toml",
+      "sha256": "19d0c35e1d68da52a9908ef3a3549acd5dd67e3e6b553111cc1e6480f8a81bb8"
+    },
+    {
+      "name": "vue-expert",
+      "path": "agents/vue-expert.toml",
+      "sha256": "5634ac8457b0d6382e1c0bb0fa26459329b7d01532b043ed6f91168912bf6014"
+    },
+    {
+      "name": "websocket-engineer",
+      "path": "agents/websocket-engineer.toml",
+      "sha256": "d7238223b966f28f011f5444953fe2d891c424b58e88bcc2616c4c170b88ac32"
+    },
+    {
+      "name": "windows-infra-admin",
+      "path": "agents/windows-infra-admin.toml",
+      "sha256": "505458b4674e1702f779df0326f22e15ec42da8fbe53154e0000f19afe089496"
+    },
+    {
+      "name": "wordpress-master",
+      "path": "agents/wordpress-master.toml",
+      "sha256": "618c4e57be65e39b5f1ca6760128d40d2e419daec5bb317a8b337cb0f32972d1"
+    },
+    {
+      "name": "workflow-orchestrator",
+      "path": "agents/workflow-orchestrator.toml",
+      "sha256": "0181ae74afe9af804e909d10f82f434ee035f02b3a864c30b5afd89650c1d339"
+    }
+  ],
+  "references": [
+    {
+      "id": "hermes-creative-ideation",
+      "source": "references/hermes-creative-ideation",
+      "target": "agent-references/hermes-creative-ideation",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "b0b2a36387ecdf363550a341ee6941fe4fae0443564d730c0121a6a66114f36c"
+        },
+        {
+          "path": "SOURCE.md",
+          "sha256": "235da51660c3ba9f2858d0ee8396a4c49eb87fdaac401cbd82d85fe28cef128f"
+        },
+        {
+          "path": "references/anti-slop.md",
+          "sha256": "796a13eb2261da541bc88e998107bde05051afe98d4593067014870ddbec4622"
+        },
+        {
+          "path": "references/exercises.md",
+          "sha256": "26d06abe06a0e9fc0777fdd1c94845bd7438d2085ebcf720b614cc4304193817"
+        },
+        {
+          "path": "references/full-prompt-library.md",
+          "sha256": "2ff29d678fe05c5f4e3bf8cfa427fa388f04af1817820acde03d34d325ee403e"
+        },
+        {
+          "path": "references/heuristics.md",
+          "sha256": "77e4a4e6d84d46a2032dacafce7f3aac7c84369d0567573d3f543454791ac71d"
+        },
+        {
+          "path": "references/method-catalog.md",
+          "sha256": "7e2c3ea7a665b34e869732cc9cbe1e3fb3bcaf2775925b764c1985af8375ffc8"
+        },
+        {
+          "path": "references/methods/affinity-diagrams.md",
+          "sha256": "530d23c4a5318081abdb02dd9a16cdccfb710f6ff3c59ca4c655103847ca1ee5"
+        },
+        {
+          "path": "references/methods/analogy-and-blending.md",
+          "sha256": "c4791856bd9cfa6cc466a7afd41a6d575e8ea891f37c3f82cc5615df6acc0d36"
+        },
+        {
+          "path": "references/methods/biomimicry.md",
+          "sha256": "858c03f00d012274ee1dd8ecb1dcbc3f0b863dfeffc81a5aee850a013ba6afb8"
+        },
+        {
+          "path": "references/methods/chance-and-remix.md",
+          "sha256": "9598c9f6ebafdfa23c4066b50b6fb9ebe2c45867786095b7775d8b5e52163c94"
+        },
+        {
+          "path": "references/methods/compression-progress.md",
+          "sha256": "bd4950f559d03ef2a225adc73cf6452acfc3d8863e41cf82ecf518aae26c29f0"
+        },
+        {
+          "path": "references/methods/creative-discipline.md",
+          "sha256": "c9bb83348fd90b1315c5d78bbbe4f18d30b3c1b8378037588442cb38404fa77d"
+        },
+        {
+          "path": "references/methods/defamiliarization.md",
+          "sha256": "588095139e2d48ab2c1af5af74676aca0bfc922f2d294c69dcb7c8351b3f8878"
+        },
+        {
+          "path": "references/methods/derive-and-mapping.md",
+          "sha256": "16b88dee7743896616c4e81aa24cb736a4b85597f2527bc1094914d16108e354"
+        },
+        {
+          "path": "references/methods/first-principles.md",
+          "sha256": "a16641171d7c2f2174f11ebb265a62d05e4872f41fb0165d8b59b5652c82a071"
+        },
+        {
+          "path": "references/methods/jobs-to-be-done.md",
+          "sha256": "35572cbcb92f3281ee066821dede7d968b319be5c9c51a842f8852efa63adf27"
+        },
+        {
+          "path": "references/methods/lateral-provocations.md",
+          "sha256": "de8149d9e88b0caf2fed9204fdabf5aded1fca374820a79bc21e228a1be01f8f"
+        },
+        {
+          "path": "references/methods/leverage-points.md",
+          "sha256": "64843a765d197451c5a6b914f27ae96e1332df6196d39b52298f62609c5c3cbd"
+        },
+        {
+          "path": "references/methods/oblique-strategies.md",
+          "sha256": "4dfeb8b6fe9440c6432c77d8c14a680a4494fd42e8732269e18515e0b26d163a"
+        },
+        {
+          "path": "references/methods/oulipo.md",
+          "sha256": "939f40ca502fb462a63609ef98f8cf484b96dd57ba380cfbbd5eb4eac36eb946"
+        },
+        {
+          "path": "references/methods/pataphysics.md",
+          "sha256": "23440de3e5a336154c24c002a66238cd1ddce166675a479a56d505c1e157af1a"
+        },
+        {
+          "path": "references/methods/pattern-languages.md",
+          "sha256": "4337612cae61449b33a09417dffb4f078437c034d018d70d0bce94191a9c6040"
+        },
+        {
+          "path": "references/methods/polya.md",
+          "sha256": "3d2cc6a75fac4cb488ddfbf8c895d7545fe7847f8f7ee6f58e4d44e5f99bcb33"
+        },
+        {
+          "path": "references/methods/premortem-and-inversion.md",
+          "sha256": "188f1897e66276942bfadd0c54b1821b867487ff60ee9265583bbd439497a71f"
+        },
+        {
+          "path": "references/methods/scamper.md",
+          "sha256": "73ab6700be4c46723a9a0d74845ce3f7ea0f722b476046ce440481790ec0cc6b"
+        },
+        {
+          "path": "references/methods/story-skeletons.md",
+          "sha256": "17925ac3f62ecb730561bf118a0c2e55d509cc4c8ec85394b51506435bf73881"
+        },
+        {
+          "path": "references/methods/triz-principles.md",
+          "sha256": "a4c877bc84f5fec2318c7a4929b86dbf1e48186d9510aff2e9a103ba9198c7a7"
+        },
+        {
+          "path": "references/methods/volume-generation.md",
+          "sha256": "605a9b158a5d7f6305d61c7c14f50584e87b8201749492256c8e3d352c35e06c"
+        }
+      ]
+    }
+  ]
+}

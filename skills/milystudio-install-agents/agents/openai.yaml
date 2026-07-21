@@ -1,0 +1,4 @@
+interface:
+  display_name: "Install MilyStudio Agents"
+  short_description: "Install verified MilyStudio Codex agent collections."
+  default_prompt: "Install the MilyStudio studio agent collection into my Codex profile safely."

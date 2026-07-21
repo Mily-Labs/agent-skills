@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Tracking"
+  short_description: "Track, stabilize, and reframe video shots."
+  default_prompt: "Stabilize this shot and keep the subject framed for the target aspect ratio."

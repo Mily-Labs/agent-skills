@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Audio Repair"
+  short_description: "Repair speech, reduce noise, and control loudness."
+  default_prompt: "Clean this dialogue and produce a natural, artifact-free result."

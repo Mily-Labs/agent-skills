@@ -14,6 +14,10 @@ One repo, installable into **Codex**, **Claude Code**, and any
 
 ## Catalog
 
+The marketplace now includes **[milystudio-studio](plugins/milystudio-studio)**:
+29 workflow skills for editing, audio, color, captions, dubbing, motion,
+delivery, and QC, plus verified `studio` and `full` Codex-agent collections.
+
 | Skill / Plugin | What it does | Install |
 |---|---|---|
 | **[text-to-lottie-studio](plugins/text-to-lottie-studio)** | Author virtuoso, art-directed **Lottie** animations from a prompt — logo reveals, kinetic type, liquid morphs, particle bursts, seamless loops — verified in a local Skia/Skottie player. | `…@mily-labs` (below) |
@@ -54,6 +58,14 @@ npx skills add Mily-Labs/agent-skills
 fork and adapt.
 
 ## Quick start (text-to-lottie-studio)
+
+To test the MilyStudio agent installer after loading the marketplace, ask:
+
+```text
+Install the MilyStudio studio agent collection safely.
+```
+
+It runs a read-only dry run first and writes only after explicit approval.
 
 ```bash
 # scaffold the local Skia/Skottie player (downloaded on demand, not vendored)

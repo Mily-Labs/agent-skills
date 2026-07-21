@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Quality Review"
+  short_description: "Perform technical, editorial, audio, and visual QC."
+  default_prompt: "Review this final export and produce an evidence-based QC report."

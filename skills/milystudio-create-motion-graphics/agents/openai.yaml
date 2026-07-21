@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Motion Graphics"
+  short_description: "Build motion graphics integrated with an edit."
+  default_prompt: "Create motion graphics that match the visual language of this project."

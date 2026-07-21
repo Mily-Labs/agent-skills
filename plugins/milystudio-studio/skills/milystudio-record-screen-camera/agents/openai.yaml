@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Capture"
+  short_description: "Record screen, camera, microphone, and audio."
+  default_prompt: "Configure and record a synchronized screen and camera session."

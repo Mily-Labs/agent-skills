@@ -1,0 +1,4 @@
+interface:
+  display_name: "MilyStudio Retime"
+  short_description: "Create speed ramps, reverse, and freeze frames."
+  default_prompt: "Add a smooth speed ramp to this clip and preserve audio sync."
