@@ -18,6 +18,13 @@
       "description": "Complete MilyStudio creator workflow skills for editing, audio, color, captions, motion, rendering, and QC.",
       "category": "Developer Tools",
       "keywords": ["video-editing", "audio-post", "captions", "motion-design", "ffmpeg"]
+    },
+    {
+      "name": "hol-guard",
+      "source": "./plugins/hol-guard",
+      "description": "Runtime safety for supported local AI coding harnesses using HOL Guard.",
+      "category": "Developer Tools",
+      "keywords": ["security", "runtime-safety", "ai-agents", "hol-guard"]
     }
   ]
 }

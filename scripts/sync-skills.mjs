@@ -52,6 +52,9 @@ const PLUGINS = {
     skills: ['text-to-lottie'],
     scripts: ['setup-player.mjs'],
   },
+  'hol-guard': {
+    skills: ['hol-guard'],
+  },
 };
 
 let count = 0;

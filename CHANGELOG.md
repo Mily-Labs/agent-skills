@@ -7,6 +7,7 @@ All notable changes to this repository are documented here. The format is based 
 ## [Unreleased]
 
 ### Added
+- `hol-guard` cross-agent runtime-safety plugin and canonical skill, registered in the Codex and Claude marketplaces and installable through skills-compatible agents.
 - `milystudio-studio` with 29 creator workflow skills for editing, audio post,
   color, captions, dubbing, motion, delivery, and QC.
 - Verified `studio` and `full` Codex agent collections, pinned reference files,

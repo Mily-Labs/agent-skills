@@ -1,0 +1,26 @@
+{
+  "name": "hol-guard",
+  "version": "1.0.0",
+  "description": "Install and operate HOL Guard runtime protection for supported local AI coding harnesses.",
+  "author": {
+    "name": "Hashgraph Online",
+    "url": "https://hol.org/guard"
+  },
+  "homepage": "https://hol.org/guard",
+  "repository": "https://github.com/hashgraph-online/hol-guard",
+  "license": "Apache-2.0",
+  "keywords": ["security", "runtime-safety", "ai-agents", "hol-guard"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "HOL Guard",
+    "shortDescription": "Runtime safety for local AI coding harnesses.",
+    "developerName": "Hashgraph Online",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://hol.org/guard",
+    "defaultPrompt": [
+      "Protect this local AI harness with HOL Guard and verify the setup with a dry run.",
+      "Check whether HOL Guard is active for this workspace and show me the evidence."
+    ]
+  }
+}
